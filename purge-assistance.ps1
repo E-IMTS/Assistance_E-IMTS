@@ -86,5 +86,5 @@ if ($reste) {
     exit 1
 }
 Write-Host "`nTout est supprimé. Redémarrez le PC, puis lancez le setup avec helpdesk.ini à côté." -ForegroundColor Green
-Write-Host "Dans l'intranet, l'ancien poste reste dans la liste : le PC reviendra comme un nouveau poste."
+Write-Host "Dans l'intranet, le PC retrouvera sa fiche et ses demandes : même nom d'ordinateur et même session Windows."
 exit 0
