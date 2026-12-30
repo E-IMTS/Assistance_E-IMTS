@@ -85,6 +85,6 @@ if ($reste) {
     $reste | ForEach-Object { Write-Host "  $_" }
     exit 1
 }
-Write-Host "`nTout est supprimé. Redémarrez le PC, puis lancez le setup avec helpdesk.ini à côté." -ForegroundColor Green
-Write-Host "Dans l'intranet, le PC retrouvera sa fiche et ses demandes : même nom d'ordinateur et même session Windows."
+Write-Host "`nTout est supprimé. Redémarrez le PC, puis lancez le setup." -ForegroundColor Green
+Write-Host "Le PC devra être autorisé de nouveau dans l'intranet. Avec le même client, il retrouvera sa fiche et ses demandes."
 exit 0
